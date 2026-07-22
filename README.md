@@ -140,6 +140,18 @@ The application retrieves the most relevant chunks from the research paper and g
 - Conversation memory
 
 ---
+## Screenshots
+
+### Home
+
+<img width="1917" height="836" alt="image" src="https://github.com/user-attachments/assets/8fbbf613-0464-4d90-a5bc-5d430c7339bf" />
+
+
+### Answer
+
+<img width="1917" height="847" alt="image" src="https://github.com/user-attachments/assets/b9e0c457-15e0-4471-a8e9-9a973e19c66c" />
+
+
 
 ##  Author
 
